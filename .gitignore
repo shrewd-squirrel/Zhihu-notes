@@ -1,0 +1,12 @@
+# Local editor and private configuration
+.obsidian/
+.env
+.env.*
+!.env.example
+.aider*
+.claude/
+.claudian/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
