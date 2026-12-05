@@ -4,15 +4,15 @@
 
 ## 笔记目录
 
-- [Feynman-Kac Formula](Feynman-Kac%20Formula.md)
-- [Fokker-Planck](Fokker-Planck.md)
-- [【科普】数学小白也能看懂的分数扩散模型](%E3%80%90%E7%A7%91%E6%99%AE%E3%80%91%E6%95%B0%E5%AD%A6%E5%B0%8F%E7%99%BD%E4%B9%9F%E8%83%BD%E7%9C%8B%E6%87%82%E7%9A%84%E5%88%86%E6%95%B0%E6%89%A9%E6%95%A3%E6%A8%A1%E5%9E%8B.md)
-- [丘成桐大学生数学竞赛应用方向考试内容说明（最新版2026）](%E4%B8%98%E6%88%90%E6%A1%90%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B%E5%BA%94%E7%94%A8%E6%96%B9%E5%90%91%E8%80%83%E8%AF%95%E5%86%85%E5%AE%B9%E8%AF%B4%E6%98%8E%EF%BC%88%E6%9C%80%E6%96%B0%E7%89%882026%EF%BC%89.md)
-- [基于分数函数的扩散模型](%E5%9F%BA%E4%BA%8E%E5%88%86%E6%95%B0%E5%87%BD%E6%95%B0%E7%9A%84%E6%89%A9%E6%95%A3%E6%A8%A1%E5%9E%8B.md)
-- [嵌套采样](%E5%B5%8C%E5%A5%97%E9%87%87%E6%A0%B7.md)
-- [接受采样](%E6%8E%A5%E5%8F%97%E9%87%87%E6%A0%B7.md)
-- [模拟退火和模拟升温](%E6%A8%A1%E6%8B%9F%E9%80%80%E7%81%AB%E5%92%8C%E6%A8%A1%E6%8B%9F%E5%8D%87%E6%B8%A9.md)
-- [点估计](%E7%82%B9%E4%BC%B0%E8%AE%A1.md)
-- [非参数高斯回归和分类](%E9%9D%9E%E5%8F%82%E6%95%B0%E9%AB%98%E6%96%AF%E5%9B%9E%E5%BD%92%E5%92%8C%E5%88%86%E7%B1%BB.md)
+- [Feynman-Kac Formula](feynman_kac.md)
+- [Fokker-Planck](fokker_planck.md)
+- [【科普】数学小白也能看懂的分数扩散模型](score_diffusion_intro.md)
+- [丘成桐大学生数学竞赛应用方向考试内容说明（最新版2026）](YCMC.md)
+- [基于分数函数的扩散模型](score_diffusion.md)
+- [嵌套采样](nested_sampling.md)
+- [接受采样](rejection_sampling.md)
+- [模拟退火和模拟升温](tempering_annealing.md)
+- [点估计](point_estimation.md)
+- [非参数高斯回归和分类](gauss_process.md)
 
 [返回总目录](../README.md)
